@@ -6,3 +6,4 @@ Ejercicio 1:
 ● Cree un archivo README.md con los objetivos del presente taller
 ● Publique su proyecto en GitHub (debe hacer desde la cuenta de uno de los integrantes del equipo,
 invitar a los otros integrantes y al docente a la cuenta felipemoralesquerol)
+
